@@ -1,0 +1,32 @@
+# ============================
+#  YOLO Project .gitignore
+# ============================
+
+# YOLO model weights (too large for GitHub, download separately)
+yolo-coco/yolov3.weights
+
+# Virtual environment
+yolo_env/
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Output videos
+output/*.avi
+output/*.mp4
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
